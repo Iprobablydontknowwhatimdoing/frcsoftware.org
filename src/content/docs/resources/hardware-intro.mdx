@@ -10,11 +10,11 @@ Most motor controllers also offer smart abilities like onboard PID controllers a
 
 Motor controllers are used throughout the robot in many mechanisms:
 
-- Intakes: Spin wheels to collect game pieces
-- Shooters: Spin flywheels to launch game pieces
-- Indexers: Move game pieces through the robot
-- Arms/Elevators: Raise and lower mechanisms (often with position control)
-- Climbers: Extend or retract climbing mechanisms
+- **Intakes**: Spin wheels to collect game pieces
+- **Shooters**: Spin flywheels to launch game pieces
+- **Indexers**: Move game pieces through the robot
+- **Arms/Elevators**: Raise and lower mechanisms (often with position control)
+- **Climbers**: Extend or retract climbing mechanisms
 
 CAN motor controllers are available through vendors such as CTR Electronics (Talon FX) and REV Robotics (SPARK MAX).
 
@@ -23,12 +23,16 @@ CAN motor controllers are available through vendors such as CTR Electronics (Tal
 
 ## Encoders
 
-Encoders measure rotational motion.
-They are reliable and less-prone to noise and interference than analog devices (such as potentiometers) because they produce digital signals.
-They can return the position and velocity of a mechanism.
+Encoders measure the position and velocity of the shaft they are mounted on.
+Most encoders in FRC produce digital (binary) signals, which are less prone to noise and interference than the analog signals devices such as [analog potentiometers](https://docs.wpilib.org/en/latest/docs/hardware/sensors/analog-potentiometers-hardware.html#analog-potentiometers-hardware) produce.
 Encoders come in a variety of form factors, and may be mounted at the end of a shaft or have a shaft run through them.
+
+Encoders come in two main flavors:
+
+- **Relative encoders** track changes in position and reset to zero when the robot is turned off. These encoders must be homed before they can provide an accurate position.
+- **Absolute encoders** track exact, unique positions across a full rotation and retain this data even when powered off.
+
 Many motor controllers also have integrated encoders.
-Relative encoders track changes in position and reset to zero when the robot is turned off, while absolute encoders track exact, unique positions across a full rotation and retain this data even when powered off.
 
 ## Beam Break
 
